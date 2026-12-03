@@ -1,0 +1,59 @@
+{
+ "out_root": "$DATA/results/dev2",
+ "episodes": [
+  0,
+  1
+ ],
+ "delays": [
+  0,
+  2
+ ],
+ "noises": [
+  0.0
+ ],
+ "methods": [
+  {
+   "label": "ccf_best",
+   "method": "ccf",
+   "kwargs": {
+    "lam": 100,
+    "r_tr": 0.3,
+    "r_rot": 0.3,
+    "kappa": 0
+   }
+  },
+  {
+   "label": "ccf_ramp",
+   "method": "ccf",
+   "kwargs": {
+    "lam": 100,
+    "r_tr": 0.3,
+    "r_rot": 0.3,
+    "kappa": 0,
+    "fusion": "ramp"
+   }
+  },
+  {
+   "label": "ccf_l1_lam10_mu0.5",
+   "method": "ccf",
+   "kwargs": {
+    "lam": 10,
+    "r_tr": 0.3,
+    "r_rot": 0.3,
+    "kappa": 0,
+    "mu": 0.5
+   }
+  },
+  {
+   "label": "ccf_l1_lam1_mu1",
+   "method": "ccf",
+   "kwargs": {
+    "lam": 1,
+    "r_tr": 0.3,
+    "r_rot": 0.3,
+    "kappa": 0,
+    "mu": 1.0
+   }
+  }
+ ]
+}

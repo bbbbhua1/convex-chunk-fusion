@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering
+\caption{Closed-loop results of $\pi_{0.5}$ on LIBERO under inference delay $d$. Jerk ratios are paired geometric means over 400 matched episodes relative to Raw (lower is smoother); time is the mean post-processing time per chunk over all delays. Bold: smoothest method per column. $^\dagger$: success differs from Raw at the same delay (exact McNemar test, $p<0.05$).}
+\label{tab:main}
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{lcccccccccc}
+\toprule
+ & \multicolumn{3}{c}{$d=0$} & \multicolumn{3}{c}{$d=2$} & \multicolumn{3}{c}{$d=4$} & \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7} \cmidrule(lr){8-10}
+Method & Succ. (\%) & $J_{\mathrm{tr}}$ ratio & $J_{\mathrm{rot}}$ ratio & Succ. (\%) & $J_{\mathrm{tr}}$ ratio & $J_{\mathrm{rot}}$ ratio & Succ. (\%) & $J_{\mathrm{tr}}$ ratio & $J_{\mathrm{rot}}$ ratio & Time (ms) \\
+\midrule
+Raw & 98.0 & 1.00 & 1.00 & 97.5 & 1.00 & 1.00 & 98.3 & 1.00 & 1.00 & -- \\
+TE \cite{zhao2023act} & 97.5 & 0.84 & 0.79 & 97.5 & 0.87 & 0.85 & 98.3 & 0.92 & 0.90 & -- \\
+LiPo \cite{son2025lipo} & 94.3$^\dagger$ & 0.56 & \textbf{0.41} & 97.8 & 0.62 & 0.49 & 96.5 & 0.78 & 0.69 & 0.65 \\
+GROOVE \cite{yun2026groove} & 97.5 & 0.68 & 0.56 & 97.5 & 0.71 & 0.61 & 98.0 & 0.90 & 0.77 & 3.34 \\
+CCF (ours) & 96.0 & \textbf{0.54} & 0.42 & 97.5 & \textbf{0.59} & \textbf{0.47} & 96.8 & 0.70 & \textbf{0.56} & 0.74 \\
+\quad w/o fusion & 96.5 & 0.66 & 0.52 & 98.5 & 0.67 & 0.54 & 96.0 & 0.77 & 0.60 & 0.73 \\
+\quad $\ell_1$ variant & 97.5 & 0.65 & 0.51 & 96.8 & 0.64 & 0.51 & 95.0$^\dagger$ & \textbf{0.70} & 0.56 & 6.50 \\
+\bottomrule
+\end{tabular}
+\end{table*}

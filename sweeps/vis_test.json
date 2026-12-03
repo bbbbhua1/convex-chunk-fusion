@@ -1,0 +1,2 @@
+{"out_root": "$DATA/results/vis_test", "episodes": [2, 3], "suites": ["libero_10", "libero_spatial"], "delays": [2], "noises": [0.0], "save_traj": true,
+ "methods": [{"label": "raw", "method": "raw"}, {"label": "ccf", "method": "ccf", "kwargs": {"lam": 1, "r_tr": 0.05, "r_rot": 0.05, "kappa": 1}}]}

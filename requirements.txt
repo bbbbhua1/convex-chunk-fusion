@@ -1,0 +1,13 @@
+# solver and experiments (CPU)
+numpy
+scipy
+numba
+cvxpy
+clarabel
+osqp
+# closed-loop client (with LIBERO / robosuite installed separately)
+websockets
+imageio
+# analysis
+pandas
+matplotlib

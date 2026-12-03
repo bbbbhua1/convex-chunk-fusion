@@ -1,0 +1,51 @@
+{
+ "out_root": "$DATA/results/main",
+ "episodes": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "save_traj": true,
+ "methods": [
+  {
+   "label": "raw",
+   "method": "raw"
+  },
+  {
+   "label": "te",
+   "method": "te"
+  },
+  {
+   "label": "lipo",
+   "method": "lipo"
+  },
+  {
+   "label": "groove",
+   "method": "groove"
+  },
+  {
+   "label": "ccf",
+   "method": "ccf",
+   "kwargs": {
+    "lam": 100,
+    "r_tr": 0.3,
+    "r_rot": 0.3,
+    "kappa": 0,
+    "fusion": "ramp"
+   }
+  }
+ ],
+ "delays": [
+  0
+ ],
+ "noises": [
+  0.1
+ ]
+}

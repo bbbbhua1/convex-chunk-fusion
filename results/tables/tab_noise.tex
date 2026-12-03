@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{Gaussian noise of standard deviation $\sigma$ added to every raw chunk ($d=0$, 400 episodes per cell): success rate (\%) and mean translational EE jerk ($\mathrm{m/s^3}$).}
+\label{tab:noise}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lcccc}
+\toprule
+ & \multicolumn{2}{c}{$\sigma=0$} & \multicolumn{2}{c}{$\sigma=0.1$} \\
+Method & Succ. & $J_{\mathrm{tr}}$ & Succ. & $J_{\mathrm{tr}}$ \\
+\midrule
+Raw & 98.0 & 3.65 & 93.0 & 29.13 \\
+TE & 97.5 & 3.10 & 94.0 & 21.07 \\
+LiPo & 94.3 & 2.13 & 91.5 & 4.06 \\
+GROOVE & 97.5 & 2.56 & 95.3 & 8.48 \\
+CCF (ours) & 96.0 & 2.06 & 92.0 & 5.16 \\
+\bottomrule
+\end{tabular}
+\end{table}

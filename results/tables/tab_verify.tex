@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{Banded ADMM versus Clarabel on random CCF instances (tolerance $10^{-8}$, 25 instances per row, $n\in\{5,10,25,50,100\}$). Worst case over the row.}
+\label{tab:verify}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lccc}
+\toprule
+Trust region, extras & Rel. obj. gap & $\max|P-P_{\mathrm{ref}}|$ & KKT res. \\
+\midrule
+SOC, limits & 4.9e-06 & 1.0e-05 & 4.2e-06 \\
+Box, limits & 4.5e-06 & 2.4e-04 & 4.0e-06 \\
+SOC & 3.9e-06 & 3.3e-05 & 9.6e-06 \\
+SOC, limits, $\ell_1$ & 3.1e-06 & 9.2e-06 & 1.7e-06 \\
+SOC, limits, tiny radii & 5.0e-06 & 2.7e-05 & 5.0e-06 \\
+Box, limits, $w=0$ & 4.6e-06 & 7.9e-04 & 6.3e-06 \\
+\bottomrule
+\end{tabular}
+\end{table}
